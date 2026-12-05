@@ -13,7 +13,7 @@ ASF,SENTINEL-1B_SLC,1,Sentinel-1B Single Look Complex Product,1,Sentinel-1B,2016
 ASF,NISAR_L1_RUNW_PROVISIONAL_V1,1,NISAR Provisional Range Doppler Unwrapped Interferogram Product (Version 1),1,NISAR,2025-10-28T00:00:00.000Z,
 ASF,SENTINEL-1A_DP_GRD_HIGH,1,Sentinel-1A Dual Polarization High Resolution Ground Range Detected Product,1,Sentinel-1A,2014-04-03T00:00:00.000Z,
 ASF,NISAR_L1_RSLC_BETA_V1,1,NISAR Beta Range Doppler Single Look Complex Product (Version 1),1,NISAR,2025-10-01T00:00:00.000Z,
-ASF,NISAR_DEM,1,Modified Copernicus Digital Elevation Models used by the NASA-ISRO Synthetic Aperture Radar (NISAR) Mission,3,DEM,2024-10-30T00:00:00.000Z,2024-11-04T10:00:00.000Z
+ASF,NISAR_DEM,1,Modified Copernicus Digital Elevation Models used by the NASA-ISRO Synthetic Aperture Radar (NISAR) Mission,3,DEM,2024-10-30T00:00:00.000Z,2026-11-01T00:00:00.000Z
 ASF,NISAR_L1_ROFF_PROVISIONAL_V1,1,NISAR Provisional Range Doppler Pixel Offsets (Version 1),1,NISAR,2025-10-28T00:00:00.000Z,
 ASF,NISAR_L2_GCOV_BETA_V1,1,NISAR Beta Geocoded Polarimetric Covariance Product (Version 1),2,NISAR,2025-10-01T00:00:00.000Z,
 ASF,OPERA_L3_DISP-S1_V1,1,OPERA Surface Displacement from Sentinel-1 validated product (Version 1),3,"Sentinel-1A,Sentinel-1B,Sentinel-1C,Sentinel-1D",2016-07-01T00:00:00.000Z,
